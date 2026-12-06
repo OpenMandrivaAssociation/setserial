@@ -25,8 +25,8 @@ and/or altering device information.
 
 %prep
 %setup -q
-%patch0 -p0
-%patch1 -p1 -b .hayesesp
+%patch 0 -p0
+%patch 1 -p1 -b .hayesesp
 
 %build
 rm -f config.cache
